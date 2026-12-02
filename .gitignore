@@ -1,0 +1,19 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter & macOS
+.ipynb_checkpoints/
+.DS_Store
+
+# Experiment plots, logs, and temporary caches
+experiments/results/*.png
+references/*.pdf
+*.log
+/tmp/
+.mpl_cache/
