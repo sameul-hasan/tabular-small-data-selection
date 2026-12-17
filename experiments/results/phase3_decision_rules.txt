@@ -1,0 +1,28 @@
+INTERPRETABLE DEPTH-3 DECISION RULE (Trained on all 480 instances for interpretation)
+Note: All generalization metrics in Phase 3 were evaluated strictly via 20-fold LODO CV.
+====================================================================================
+|--- p_raw <= 15.500
+|   |--- p_num <= 12.000
+|   |   |--- nonlinearity_gap <= -0.016
+|   |   |   |--- value: [0.010, 0.008, 0.004, -0.010, -0.012]
+|   |   |--- nonlinearity_gap >  -0.016
+|   |   |   |--- value: [0.022, 0.023, 0.015, -0.013, -0.047]
+|   |--- p_num >  12.000
+|   |   |--- value: [0.045, 0.043, 0.031, 0.026, -0.145]
+|--- p_raw >  15.500
+|   |--- linear_cv_auc <= 0.566
+|   |   |--- value: [0.016, 0.011, 0.000, -0.043, 0.015]
+|   |--- linear_cv_auc >  0.566
+|   |   |--- linear_cv_auc <= 0.937
+|   |   |   |--- value: [0.008, 0.006, 0.004, -0.015, -0.003]
+|   |   |--- linear_cv_auc >  0.937
+|   |   |   |--- value: [0.004, -0.003, 0.001, -0.000, -0.001]
+
+====================================================================================
+LEAF SUMMARY (Predicted Best Model per Leaf):
+  Leaf  3 (n= 69): Recommend -> CatBoost        | CatBoost=+0.0102, Random Forest=+0.0076, XGBoost=+0.0039, MLP=-0.0100, Linear (LogReg)=-0.0118
+  Leaf  4 (n= 51): Recommend -> Random Forest   | CatBoost=+0.0225, Random Forest=+0.0229, XGBoost=+0.0152, MLP=-0.0135, Linear (LogReg)=-0.0471
+  Leaf  5 (n= 24): Recommend -> CatBoost        | CatBoost=+0.0455, Random Forest=+0.0431, XGBoost=+0.0307, MLP=+0.0259, Linear (LogReg)=-0.1452
+  Leaf  7 (n= 21): Recommend -> CatBoost        | CatBoost=+0.0162, Random Forest=+0.0108, XGBoost=+0.0004, MLP=-0.0428, Linear (LogReg)=+0.0154
+  Leaf  9 (n=245): Recommend -> CatBoost        | CatBoost=+0.0076, Random Forest=+0.0063, XGBoost=+0.0041, MLP=-0.0148, Linear (LogReg)=-0.0032
+  Leaf 10 (n= 70): Recommend -> CatBoost        | CatBoost=+0.0044, Random Forest=-0.0034, XGBoost=+0.0007, MLP=-0.0005, Linear (LogReg)=-0.0013

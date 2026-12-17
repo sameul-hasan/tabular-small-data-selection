@@ -14,6 +14,8 @@ __pycache__/
 # Experiment plots, logs, and temporary caches
 experiments/results/*.png
 references/*.pdf
+data/openml_cache/
+catboost_info/
 *.log
 /tmp/
 .mpl_cache/

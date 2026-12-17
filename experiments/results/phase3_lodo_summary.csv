@@ -1,0 +1,10 @@
+strategy,mean_roc_auc,mean_regret_vs_oracle,median_cpu_ms,mean_cpu_ms,speedup_vs_inner_cv
+Oracle (Upper Bound),0.86809,0.0,1460.1,1912.5,4.8
+Inner-CV Selection,0.85842,0.00967,7009.7,7317.6,1.0
+Smart Meta-Predictor (LODO),0.85689,0.0112,2862.4,3501.8,2.45
+Simple If-Else Rule (LODO),0.85875,0.00935,2733.2,3437.5,2.56
+Always CatBoost,0.86016,0.00793,3214.9,3696.8,2.18
+Always Random Forest,0.85766,0.01044,1631.2,1698.1,4.3
+Always XGBoost,0.8547,0.0134,309.0,310.2,22.68
+Always MLP,0.83769,0.03041,1067.8,1133.0,6.56
+Always Linear (LogReg),0.83365,0.03444,341.8,479.5,20.51

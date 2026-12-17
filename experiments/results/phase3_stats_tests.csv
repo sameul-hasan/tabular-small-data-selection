@@ -1,0 +1,20 @@
+scope,test,comparison,statistic,p_value,p_holm,nemenyi_cd_005,detail
+Base Models: n=100 (0% noise),Friedman,All 5 models,18.56,0.0009588271492196722,,1.3639,CatBoost=2.05; Random Forest=2.45; XGBoost=3.55; MLP=3.90; Linear (LogReg)=3.05
+Base Models: n=250 (0% noise),Friedman,All 5 models,14.6,0.005606971834108851,,1.3639,CatBoost=2.00; Random Forest=2.65; XGBoost=3.35; MLP=3.70; Linear (LogReg)=3.30
+Base Models: n=500 (0% noise),Friedman,All 5 models,14.1454,0.006845279613162187,,1.3639,CatBoost=2.15; Random Forest=2.55; XGBoost=3.02; MLP=3.52; Linear (LogReg)=3.75
+Base Models: n=1000 (0% noise),Friedman,All 5 models,45.2824,3.473060937482531e-09,,1.3639,CatBoost=1.90; Random Forest=2.35; XGBoost=2.27; MLP=3.83; Linear (LogReg)=4.65
+Base Models: 20% Label Noise (n=500),Friedman,All 5 models,15.08,0.0045381356901571124,,1.3639,CatBoost=2.45; Random Forest=2.40; XGBoost=3.40; MLP=4.00; Linear (LogReg)=2.75
+Base Models: 20% Feature Noise (n=500),Friedman,All 5 models,33.8,8.189856397307939e-07,,1.3639,CatBoost=2.20; Random Forest=2.25; XGBoost=2.30; MLP=4.10; Linear (LogReg)=4.15
+Deployable Strategies (Overall 480 instances),Friedman,All 8 strategies,56.8959,6.269353309475865e-10,,2.3477,Inner-CV Selection=4.10; Smart Meta-Predictor (LODO)=3.23; Simple If-Else Rule (LODO)=3.45; Always CatBoost=2.67; Always Random Forest=3.90; Always XGBoost=5.80; Always MLP=7.10; Always Linear (LogReg)=5.75
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Inner-CV Selection,88.0,0.5458755493164062,0.9047508239746094,,"wins=13/20, mean_diff=-0.00153"
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Always CatBoost,12.0,0.21352435403618242,0.6405730621085473,,"wins=3/20, mean_diff=-0.00327"
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Always Random Forest,84.0,0.4523754119873047,0.9047508239746094,,"wins=12/20, mean_diff=-0.00077"
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Always XGBoost,37.0,0.009435653686523438,0.03774261474609375,,"wins=17/20, mean_diff=+0.00220"
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Always MLP,19.0,0.0005855560302734375,0.003513336181640625,,"wins=17/20, mean_diff=+0.01920"
+Pairwise vs Smart Meta-Predictor (LODO),Wilcoxon,Smart Meta-Predictor (LODO) vs Always Linear (LogReg),26.0,0.0019855499267578125,0.009927749633789062,,"wins=17/20, mean_diff=+0.02324"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Inner-CV Selection,83.0,0.4304332733154297,0.8608665466308594,,"wins=14/20, mean_diff=+0.00032"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Always CatBoost,0.0,0.027707849358079868,0.0831235480742396,,"wins=0/20, mean_diff=-0.00142"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Always Random Forest,70.0,0.49965637964334186,0.8608665466308594,,"wins=10/20, mean_diff=+0.00109"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Always XGBoost,20.0,0.0007076263427734375,0.0035381317138671875,,"wins=18/20, mean_diff=+0.00405"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Always MLP,7.0,3.62396240234375e-05,0.000217437744140625,,"wins=17/20, mean_diff=+0.02106"
+Pairwise vs Simple If-Else Rule (LODO),Wilcoxon,Simple If-Else Rule (LODO) vs Always Linear (LogReg),37.0,0.009435653686523438,0.03774261474609375,,"wins=15/20, mean_diff=+0.02509"

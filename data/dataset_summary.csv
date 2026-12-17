@@ -1,0 +1,21 @@
+data_id,name,domain,n_rows,n_features,n_numeric,n_categorical,missing_pct,minority_rate
+1590,adult,Census/Income,48842,14,6,8,0.95,0.2393
+42178,telco-customer-churn,Telecom,7043,19,3,16,0.0,0.2654
+38,sick,Medical,3772,29,7,22,5.54,0.0612
+4534,phishing-websites,Cybersecurity,11055,30,0,30,0.0,0.4431
+3,kr-vs-kp,Games/Logic,3196,36,0,36,0.0,0.4778
+24,mushroom,Biology,8124,22,0,22,1.39,0.482
+44157,eye-movements,Cognitive Science,7608,23,20,3,0.0,0.5
+44162,compass,Social/Justice,16644,17,8,9,0.0,0.5
+42477,credit-card-default,Finance/Credit,30000,23,23,0,0.0,0.2212
+44089,credit,Finance/Credit,16714,10,10,0,0.0,0.5
+1120,magic-telescope,Physics,19020,10,10,0,0.0,0.3516
+44,spambase,Email/Text,4601,57,57,0,0.0,0.394
+1489,phoneme,Acoustics,5404,5,5,0,0.0,0.2935
+1462,banknote-auth,Finance/Image,1372,4,4,0,0.0,0.4446
+1471,eeg-eye-state,Medical/EEG,14980,14,14,0,0.0,0.4488
+1504,steel-plates-fault,Manufacturing,1941,33,33,0,0.0,0.3467
+1067,kc1,Software Eng.,2109,21,21,0,0.0,0.1546
+1053,jm1,Software Eng.,10885,21,21,0,0.01,0.1935
+1049,pc4,Software Eng.,1458,37,37,0,0.0,0.1221
+1050,pc3,Software Eng.,1563,37,37,0,0.0,0.1024
